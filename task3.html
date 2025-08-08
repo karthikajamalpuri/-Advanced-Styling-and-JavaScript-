@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Styling & JS Task</title>
+  <link rel="stylesheet" href="task3.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Advanced Styling & JavaScript</h1>
+    </header>
+
+    <section class="quiz-section">
+      <h2>🧠 Interactive Quiz</h2>
+      <div id="quiz">
+        <p id="question">Question here...</p>
+        <div id="answers" class="btn-grid"></div>
+        <button id="next-btn">Next</button>
+      </div>
+    </section>
+
+    <section class="api-section">
+      <h2>🎭 Random Joke API</h2>
+      <p id="joke">Click below to get a joke!</p>
+      <button onclick="getJoke()">Get Joke</button>
+    </section>
+  </div>
+
+  <script src="task3.js"></script>
+</body>
+</html>
